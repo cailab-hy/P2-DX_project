@@ -3,7 +3,7 @@
  "n_seen": 119,
  "n_unseen": 47,
  "mean_cm": 0.83,
- "median_cm": 0.15,
+ "median_cm": 0.16,
  "max_cm": 7.7,
  "bins_lt2_2to5_5to10_ge10": [
   99,

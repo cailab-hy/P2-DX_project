@@ -1,8 +1,9 @@
 #usda 1.0
 (
     defaultPrim = "DX_Hub_Building_add_obj"
-    doc = "TEST scene 2026-12-01: DX Hub 11-02 layout + FJD-scan-fitted building (scanfit_building.usda)."
+    doc = "TEST scene v2c 2026-12-01: base + FJD-scan-fitted building (scanfit_building.usda) + entrances at the tape widths (entrance_fix_tape.usda)."
     subLayers = [
+        @./entrance_fix_tape.usda@,
         @./scanfit_building.usda@,
         @../DX_Hub_Building_add_obj_v1_layout_20261102/DX_Hub_Building_add_obj_v1_layout_20261102.usda@
     ]
