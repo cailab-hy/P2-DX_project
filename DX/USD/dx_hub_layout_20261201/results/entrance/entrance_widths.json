@@ -13,7 +13,17 @@
    "1.1-1.5": 152.3,
    "1.5-1.9": 150.9,
    "1.9-2.25": 154.4
-  }
+  },
+  "v2c_faces_y": {
+   "south_jamb": 16.785,
+   "north_jamb": 18.265
+  },
+  "north_jamb_scan_face_y": {
+   "0.1-0.45m": 18.27,
+   "0.7-1.9m": 18.26
+  },
+  "wall_005_end_y": 18.297,
+  "note": "north jamb at its scan face 18.265 (stands 2-3 cm south of the wall end on the hall side, 4-5 cm on the room side), south jamb 148 cm south of it"
  },
  "kitchen_entrance_cm": {
   "what": "wall_052 south face <-> bar counter Section_2 north end",

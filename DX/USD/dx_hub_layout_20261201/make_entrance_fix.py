@@ -1,9 +1,11 @@
 """v2c (2026-12-01): two entrances set to the tape widths, over the scan-fitted building (scanfit_building.usda).
 The v2 rigid fits move whole elements, so they kept P2-DX main's doorway post spacing; checked against the scan and tape:
   care room west entrance (Glass/G_CareRoomWest), black post <-> black post: main / v2 140.0 cm, tape 148 (direct) /
-      149.5 (robot side) / 147.8 (lidar), FJD scan 151-157 by height (sparse edge points widen it). Set to 148.0 cm,
-      centred on the scan opening centre (y 17.5005): middle post -12.7 cm, north post -4.7 cm along the wall; the glass
-      pane 58 -> 45 cm; frame mesh points, pane, header and their six colliders.
+      149.5 (robot side) / 147.8 (lidar), FJD scan 151-157 by height (sparse edge points widen it). Set to 148.0 cm
+      from the north black jamb: its face toward the doorway in the scan is y 18.265 (0.1-0.45 m: 18.27, 0.7-1.9 m: 18.26;
+      it stands 2-3 cm south of the wall end on the hall side, 4-5 cm on the room side), south jamb 148 cm south of it
+      (16.785): middle post -10.3 cm, north post -2.2 cm along the wall; glass pane 58 -> 47.7 cm; frame mesh points,
+      pane, header and their six colliders.
   kitchen entrance, wall_052 <-> bar counter Section_2 north end: v2 122.2 cm, tape 121 / 121.5 / 120.0, scan 121.2
       (band medians). wall_052 face 12.7175 -> 12.705 (mesh + collider).
       Counter north end as ONE plane (proposal 1, user 12-01): main builds the 3 cm top slab 1.5 cm larger than the body
@@ -20,7 +22,7 @@ from scanfit_common import BUILDING as B, HERE, LAYER, SCENE, TWIN
 
 ENTRANCE = os.path.join(HERE, 'entrance_fix_tape.usda')
 G = f'{B}/Glass/G_CareRoomWest'
-SCAN_S, SCAN_N = 16.739, 18.262           # scan inner faces of the doorway posts (median of the 0.7-1.9 m bands)
+N_FACE = 18.265                           # scan face of the north black jamb toward the doorway (anchor)
 TAPE_DOOR = 1.480                         # care room west entrance, tape (direct)
 COUNTER_END, TAPE_KITCHEN = 11.495, 1.210 # Section_2 north end (kept), kitchen tape (direct)
 
@@ -31,8 +33,7 @@ bc = UsdGeom.BBoxCache(0, ['default', 'render', 'guide', 'proxy'])
 def wr(path):
     r = bc.ComputeWorldBound(src.GetPrimAtPath(path)).ComputeAlignedRange(); return r.GetMin(), r.GetMax()
 
-centre = (SCAN_S + SCAN_N) / 2
-S_IN, N_IN = centre - TAPE_DOOR / 2, centre + TAPE_DOOR / 2
+S_IN, N_IN = N_FACE - TAPE_DOOR, N_FACE
 cur_s = wr(f'{B}/Collision/glass_post_G_CareRoomWest_0_16850_316')[1][1]
 cur_n = wr(f'{B}/Collision/glass_post_G_CareRoomWest_1_18300_319')[0][1]
 dS, dN = S_IN - cur_s, N_IN - cur_n
