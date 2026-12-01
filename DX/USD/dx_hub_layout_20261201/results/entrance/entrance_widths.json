@@ -1,8 +1,30 @@
 {
  "date": "2026-12-01",
- "care_room_west_entrance_cm": {"what": "black post <-> black post (clear)", "main_v2": 140.0, "v2c": 148.0,
-   "tape_direct": 148.0, "tape_robot_side": 149.5, "lidar": 147.8,
-   "fjd_scan_by_height": {"0.3-0.7": 157.2, "0.7-1.1": 153.6, "1.1-1.5": 152.3, "1.5-1.9": 150.9, "1.9-2.25": 154.4}},
- "kitchen_entrance_cm": {"what": "wall_052 south face <-> bar counter Section_2 north end", "main_v2": 122.2, "v2c": 121.0,
-   "tape_direct": 121.0, "tape_robot_side": 121.5, "lidar": 120.0, "fjd_scan_band_medians": 121.2}
+ "care_room_west_entrance_cm": {
+  "what": "black post <-> black post (clear)",
+  "main_v2": 140.0,
+  "v2c": 148.0,
+  "tape_direct": 148.0,
+  "tape_robot_side": 149.5,
+  "lidar": 147.8,
+  "fjd_scan_by_height": {
+   "0.3-0.7": 157.2,
+   "0.7-1.1": 153.6,
+   "1.1-1.5": 152.3,
+   "1.5-1.9": 150.9,
+   "1.9-2.25": 154.4
+  }
+ },
+ "kitchen_entrance_cm": {
+  "what": "wall_052 south face <-> bar counter Section_2 north end",
+  "main_v2_top_edge": 122.2,
+  "main_v2_body_and_collider": 123.7,
+  "v2c": 120.5,
+  "v2c_note": "counter north end flush at y 11.500 (top, body and collider; main had the top 1.5 cm beyond the body), wall_052 y 12.705",
+  "tape_direct": 121.0,
+  "tape_robot_side": 121.5,
+  "lidar": 120.0,
+  "fjd_scan_band_medians": 121.2,
+  "fjd_scan_counter_face_y": 11.502
+ }
 }

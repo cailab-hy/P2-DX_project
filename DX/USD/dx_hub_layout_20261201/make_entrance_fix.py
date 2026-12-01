@@ -5,7 +5,11 @@ The v2 rigid fits move whole elements, so they kept P2-DX main's doorway post sp
       centred on the scan opening centre (y 17.5005): middle post -12.7 cm, north post -4.7 cm along the wall; the glass
       pane 58 -> 45 cm; frame mesh points, pane, header and their six colliders.
   kitchen entrance, wall_052 <-> bar counter Section_2 north end: v2 122.2 cm, tape 121 / 121.5 / 120.0, scan 121.2
-      (band medians). Counter end kept (y 11.495, scan 11.502); wall_052 face 12.7175 -> 12.705 (mesh + collider).
+      (band medians). wall_052 face 12.7175 -> 12.705 (mesh + collider).
+      Counter north end as ONE plane (proposal 1, user 12-01): main builds the 3 cm top slab 1.5 cm larger than the body
+      (P2-DX 08_building_v3_usd.py, buffer 0.015) and the collider at the body size, so the top ended at y 11.495 and the
+      body + collider at 11.480; the real counter is flush (scan 11.502 at all heights). Top, body and collider -> 11.500,
+      giving 120.5 cm at every height (tape 121).
 Writes entrance_fix_tape.usda and rewrites the test scene with it on top:  scene = entrance_fix_tape + scanfit_building + base.
     python make_entrance_fix.py          (after make_scanfit.py)"""
 import os, sys
@@ -36,7 +40,7 @@ print(f'care room: middle post {cur_s:.4f} -> {S_IN:.4f} ({dS * 100:+.1f} cm), n
 
 if os.path.exists(ENTRANCE): os.remove(ENTRANCE)
 lay = Sdf.Layer.CreateNew(ENTRANCE)
-lay.documentation = ('v2c 2026-12-01: care room west entrance 148.0 cm and kitchen wall_052 121.0 cm from the counter, '
+lay.documentation = ('v2c 2026-12-01: care room west entrance 148.0 cm; kitchen wall_052 at the tape width and the counter north end flush (120.5 cm), '
                      'set to the tape widths (make_entrance_fix.py). Test scene only.')
 ost = Usd.Stage.Open(lay)
 
@@ -45,7 +49,8 @@ def shift_points(rel, rules):
     p = src.GetPrimAtPath(f'{G}/{rel}'); v = np.array(UsdGeom.Mesh(p).GetPointsAttr().Get(), dtype=np.float64)
     for lo, hi, d in rules:
         k = (v[:, 1] > lo) & (v[:, 1] < hi); v[k, 1] += d
-    UsdGeom.Mesh(ost.OverridePrim(p.GetPath())).CreatePointsAttr([Gf.Vec3f(*x) for x in v])
+    mo = UsdGeom.Mesh(ost.OverridePrim(p.GetPath())); mo.CreatePointsAttr([Gf.Vec3f(*x) for x in v])
+    mo.CreateExtentAttr([Gf.Vec3f(*v.min(0)), Gf.Vec3f(*v.max(0))])  # keep the bounds in step with the moved points
 
 
 MID, NOR = (16.82, 16.88), (18.27, 18.33)  # local (main-frame) y of the middle / north post vertices
@@ -77,6 +82,16 @@ for path in (f'{B}/Walls/wall_052', f'{B}/Collision/wall_052_52'):
     x = UsdGeom.Xformable(ost.OverridePrim(p.GetPath()))
     x.AddTranslateOp(opSuffix='entrance').Set(Gf.Vec3d(0, dW, 0)); x.GetXformOpOrderAttr().Set(['xformOp:translate:entrance'] + old)
 print(f'kitchen: wall_052 face {cur_w:.4f} -> {W_TARGET:.4f} ({dW * 100:+.2f} cm)')
+
+COUNTER_N = 11.500                        # proposal 1: the counter north end flush at the scan face
+sec = src.GetPrimAtPath(f'{B}/Fixtures/U_table_north_bar/Section_2')
+v = np.array(UsdGeom.Mesh(sec).GetPointsAttr().Get(), dtype=np.float64)   # world == local for this prim
+kn = v[:, 1] > 11.47                                                        # north-end vertices (body 11.480, top 11.495)
+v[kn, 1] = COUNTER_N
+mo = UsdGeom.Mesh(ost.OverridePrim(sec.GetPath())); mo.CreatePointsAttr([Gf.Vec3f(*x) for x in v])
+mo.CreateExtentAttr([Gf.Vec3f(*v.min(0)), Gf.Vec3f(*v.max(0))])
+_, _, _, c0, c1 = span('U_table_north_bar_2_323'); set_span('U_table_north_bar_2_323', c0, COUNTER_N)
+print(f'kitchen: counter Section_2 north end {int(kn.sum())} vertices -> {COUNTER_N}, collider {c1:.3f} -> {COUNTER_N}')
 lay.Save()
 
 if os.path.exists(SCENE): os.remove(SCENE)
