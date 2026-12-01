@@ -1,0 +1,14 @@
+{
+ "scene": "../DX_Hub_Building_add_obj_v1/DX_Hub_Building_add_obj_v1.usda",
+ "n_seen": 118,
+ "n_unseen": 49,
+ "mean_cm": 1.92,
+ "median_cm": 1.5,
+ "max_cm": 8.7,
+ "bins_lt2_2to5_5to10_ge10": [
+  75,
+  33,
+  10,
+  0
+ ]
+}

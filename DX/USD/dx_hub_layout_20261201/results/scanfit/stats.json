@@ -1,0 +1,14 @@
+{
+ "scene": "dx_hub_scanfit.usda",
+ "n_seen": 119,
+ "n_unseen": 47,
+ "mean_cm": 0.83,
+ "median_cm": 0.15,
+ "max_cm": 7.7,
+ "bins_lt2_2to5_5to10_ge10": [
+  99,
+  17,
+  3,
+  0
+ ]
+}

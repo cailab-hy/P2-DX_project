@@ -1,0 +1,1163 @@
+#usda 1.0
+(
+    doc = "DX Hub building fitted (x, y, yaw) to the FJD scan 10/30 + 11/02 (2026-12-01); objects, glass panes, ceiling, unscanned rooms: P2-DX main. Test scene only."
+)
+
+over "DX_Hub_Building_add_obj"
+{
+    over "Building"
+    {
+        over "Walls"
+        {
+            over "wall_002"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999260370534688, -0.01216225400758101, 0, 0), (0.01216225400758101, 0.9999260370534688, 0, 0), (0, 0, 1, 0), (-0.16835108209667915, -0.18251929542138967, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_005"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999986648185323, -0.0016341239710665567, 0, 0), (0.0016341239710665567, 0.9999986648185323, 0, 0), (0, 0, 1, 0), (-0.04734384659227775, -0.006937994077844678, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_006"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999612292957482, -0.00880567460994014, 0, 0), (0.00880567460994014, 0.9999612292957482, 0, 0), (0, 0, 1, 0), (0.10584155286040975, 0.019479044063578144, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_008"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999867042576849, -0.00515667604697704, 0, 0), (0.00515667604697704, 0.9999867042576849, 0, 0), (0, 0, 1, 0), (-0.07635816311190091, -0.020165803173675556, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_009"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999331858726154, 0.011559575712003795, 0, 0), (-0.011559575712003795, 0.9999331858726154, 0, 0), (0, 0, 1, 0), (0.22265627085952, -0.007415387956744013, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_014"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9994718488037042, -0.03249651441163183, 0, 0), (0.03249651441163183, 0.9994718488037042, 0, 0), (0, 0, 1, 0), (-0.6801307369280707, -0.007637034352139693, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_015"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999880794180108, -0.004882726889554277, 0, 0), (0.004882726889554277, 0.9999880794180108, 0, 0), (0, 0, 1, 0), (0.047594482840477514, 0.01758634296782624, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_017"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999811865538019, -0.0061340474770329445, 0, 0), (0.0061340474770329445, 0.9999811865538019, 0, 0), (0, 0, 1, 0), (0.058669479621858756, 0.02230768831982033, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_018"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999955181827763, -0.0029939295851177847, 0, 0), (0.0029939295851177847, 0.9999955181827763, 0, 0), (0, 0, 1, 0), (0.009588881128582027, 0.006553063169221218, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_019"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999729392949293, -0.0073566757343082045, 0, 0), (0.0073566757343082045, 0.9999729392949293, 0, 0), (0, 0, 1, 0), (-0.1343572266142159, 0.027867358591164404, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_023"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9996500319734761, -0.02645398978279189, 0, 0), (0.02645398978279189, 0.9996500319734761, 0, 0), (0, 0, 1, 0), (-0.010199476880565328, 0.15565753102805635, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_024"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999917396373567, -0.004064561114441084, 0, 0), (0.004064561114441084, 0.9999917396373567, 0, 0), (0, 0, 1, 0), (0.04059883437992884, 0.0242084563938203, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_025"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999793863037393, -0.0064208229688216085, 0, 0), (0.0064208229688216085, 0.9999793863037393, 0, 0), (0, 0, 1, 0), (0.07194427173147133, 0.038353102328297695, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_026"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999496874123, -0.0003172147109906505, 0, 0), (0.0003172147109906505, 0.9999999496874123, 0, 0), (0, 0, 1, 0), (0.01481340441669765, 0.0018978201326884658, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_027"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999843722222512, -0.005590644978008317, 0, 0), (0.005590644978008317, 0.9999843722222512, 0, 0), (0, 0, 1, 0), (-0.023056580335846455, 0.05158984358427876, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_028"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999792376781785, -0.006443928349147188, 0, 0), (0.006443928349147188, 0.9999792376781785, 0, 0), (0, 0, 1, 0), (-0.12222663457416427, 0.040018287681084175, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_029"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999955241215753, -0.009461266571937792, 0, 0), (0.009461266571937792, 0.999955241215753, 0, 0), (0, 0, 1, 0), (-0.1730869912608588, 0.05880795191198729, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_031"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999091682339196, -0.01347795539950654, 0, 0), (0.01347795539950654, 0.9999091682339196, 0, 0), (0, 0, 1, 0), (-0.2966048943436048, 0.053673542965597676, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_033"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999990286937398, -0.00440749711974041, 0, 0), (0.00440749711974041, 0.999990286937398, 0, 0), (0, 0, 1, 0), (-0.0912582884524511, 0.028057583869355085, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_039"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999988922369679, -0.0014884639186094667, 0, 0), (0.0014884639186094667, 0.9999988922369679, 0, 0), (0, 0, 1, 0), (-0.0015819328815016576, -0.015640745616339657, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_040"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998924443253486, -0.014666280410504674, 0, 0), (0.014666280410504674, 0.9998924443253486, 0, 0), (0, 0, 1, 0), (0.18184670736366076, 0.013001519442923382, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_041"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999345497307459, -0.011440990113204428, 0, 0), (0.011440990113204428, 0.9999345497307459, 0, 0), (0, 0, 1, 0), (0.15280296217048317, 0.06661528820578155, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_042"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999797719676033, -0.006360476052940834, 0, 0), (0.006360476052940834, 0.9999797719676033, 0, 0), (0, 0, 1, 0), (0.0828007483884472, 0.019090859635987556, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_043"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999970824241257, -0.007638760780459811, 0, 0), (0.007638760780459811, 0.999970824241257, 0, 0), (0, 0, 1, 0), (0.09907860739576169, -0.015522012731425505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_045"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999995951366396, -0.002845566870874911, 0, 0), (0.002845566870874911, 0.999995951366396, 0, 0), (0, 0, 1, 0), (0.020892536258125816, -0.029655498788121015, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_047"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999997086891079, 0.0007632965998574986, 0, 0), (-0.0007632965998574986, 0.9999997086891079, 0, 0), (0, 0, 1, 0), (-0.0030466263982791286, 0.014100711145704992, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_048"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999998306164105, -0.0005820370696008486, 0, 0), (0.0005820370696008486, 0.9999998306164105, 0, 0), (0, 0, 1, 0), (0.015534120141209473, 0.007558819130171646, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_050"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999982286155471, -0.0018822236232623902, 0, 0), (0.0018822236232623902, 0.9999982286155471, 0, 0), (0, 0, 1, 0), (0.03662131985049566, 0.019062652321745865, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_051"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999963947598839, -0.008491378129988314, 0, 0), (0.008491378129988314, 0.999963947598839, 0, 0), (0, 0, 1, 0), (-0.04509961805666407, 0.05076743279007179, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_054"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999893352898667, 0.004618366218772703, 0, 0), (-0.004618366218772703, 0.9999893352898667, 0, 0), (0, 0, 1, 0), (0.05943219618422724, 0.0376339535874628, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_057"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998695859425226, -0.01614964727566635, 0, 0), (0.01614964727566635, 0.9998695859425226, 0, 0), (0, 0, 1, 0), (-0.22650759499918038, -0.2431721290296167, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_058"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998373644498052, 0.01803454047286345, 0, 0), (-0.01803454047286345, 0.9998373644498052, 0, 0), (0, 0, 1, 0), (0.30711867639687185, -0.008835819319187976, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_059"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999549811324321, -0.00948871479376167, 0, 0), (0.00948871479376167, 0.9999549811324321, 0, 0), (0, 0, 1, 0), (-0.16876301755607548, -0.00822317810383666, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_061"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999553476447692, -0.009450011461826897, 0, 0), (0.009450011461826897, 0.9999553476447692, 0, 0), (0, 0, 1, 0), (-0.20950964171556907, -0.021013506303223295, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_062"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999946789014, 0.00010316102527711738, 0, 0), (-0.00010316102527711738, 0.9999999946789014, 0, 0), (0, 0, 1, 0), (0.0020553200200410515, -0.039905083615273895, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_065"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9996129699373804, -0.02781924393239003, 0, 0), (0.02781924393239003, 0.9996129699373804, 0, 0), (0, 0, 1, 0), (-0.6066694174266036, 0.1468518216248924, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_066"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999825162851439, -0.0059133006038927065, 0, 0), (0.0059133006038927065, 0.9999825162851439, 0, 0), (0, 0, 1, 0), (0.0669016707428427, 0.021380983531859243, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_067"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999897262258395, -0.004532928718894338, 0, 0), (0.004532928718894338, 0.9999897262258395, 0, 0), (0, 0, 1, 0), (-0.02839720715608962, 0.003687867722071303, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_068"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999475979001032, -0.010237258119897829, 0, 0), (0.010237258119897829, 0.9999475979001032, 0, 0), (0, 0, 1, 0), (0.1515369245333673, 0.05470902905830677, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_071"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999996236978728, 0.0027433607826382158, 0, 0), (-0.0027433607826382158, 0.999996236978728, 0, 0), (0, 0, 1, 0), (0.03993051059187596, -0.017651236595479958, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_072"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999759297655533, -0.006938291541666393, 0, 0), (0.006938291541666393, 0.9999759297655533, 0, 0), (0, 0, 1, 0), (-0.007103338036428042, 0.059123289363845366, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "wall_fill_073"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999112406100078, -0.013323321723774208, 0, 0), (0.013323321723774208, 0.9999112406100078, 0, 0), (0, 0, 1, 0), (0.150972724462199, 0.08055186328059882, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "header_074"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999780193542385, -0.006630294742636764, 0, 0), (0.006630294742636764, 0.9999780193542385, 0, 0), (0, 0, 1, 0), (-0.13488398716453576, 0.02532563793813125, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "jamb_fill_075"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999670827760485, 0.025656112812871588, 0, 0), (-0.025656112812871588, 0.999670827760485, 0, 0), (0, 0, 1, 0), (0.29826846701529597, -0.1570973201352288, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "header_076"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999972417940142, -0.007427203979012978, 0, 0), (0.007427203979012978, 0.999972417940142, 0, 0), (0, 0, 1, 0), (-0.15174968160268598, 0.046213569630142004, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "gap_fill_jog_154"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999046284850277, 0.013810645684354512, 0, 0), (-0.013810645684354512, 0.9999046284850277, 0, 0), (0, 0, 1, 0), (-0.22176525582339401, -0.11103936986464724, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "gap_fill_159"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999491848682, -0.0003187950138626783, 0, 0), (0.0003187950138626783, 0.9999999491848682, 0, 0), (0, 0, 1, 0), (-0.03215800466490526, 0.017927746457718996, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "gap_fill_162"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999965901671511, 0.0026114467390429223, 0, 0), (-0.0026114467390429223, 0.9999965901671511, 0, 0), (0, 0, 1, 0), (-0.0727696048739439, 0.0008961888199685575, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "gap_fill_169"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999438175098924, -0.010600086025264103, 0, 0), (0.010600086025264103, 0.9999438175098924, 0, 0), (0, 0, 1, 0), (0.13822831351880177, 0.01454647734984249, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "gap_fill_170"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999998295114836, -0.0005839323624084997, 0, 0), (0.0005839323624084997, 0.9999998295114836, 0, 0), (0, 0, 1, 0), (-0.0010499334854684461, 0.007622059485115074, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "diagonal_0"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999985034878155, -0.0017300352971574963, 0, 0), (0.0017300352971574963, 0.9999985034878155, 0, 0), (0, 0, 1, 0), (0.011164898792245026, -0.002846422827828654, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+        }
+
+        over "Collision"
+        {
+            over "wall_002_2"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999260370534688, -0.01216225400758101, 0, 0), (0.01216225400758101, 0.9999260370534688, 0, 0), (0, 0, 1, 0), (-0.16835108209667915, -0.18251929542138967, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_005_5"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999986648185323, -0.0016341239710665567, 0, 0), (0.0016341239710665567, 0.9999986648185323, 0, 0), (0, 0, 1, 0), (-0.04734384659227775, -0.006937994077844678, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_006_6"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999612292957482, -0.00880567460994014, 0, 0), (0.00880567460994014, 0.9999612292957482, 0, 0), (0, 0, 1, 0), (0.10584155286040975, 0.019479044063578144, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_008_8"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999867042576849, -0.00515667604697704, 0, 0), (0.00515667604697704, 0.9999867042576849, 0, 0), (0, 0, 1, 0), (-0.07635816311190091, -0.020165803173675556, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_009_9"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999331858726154, 0.011559575712003795, 0, 0), (-0.011559575712003795, 0.9999331858726154, 0, 0), (0, 0, 1, 0), (0.22265627085952, -0.007415387956744013, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_014_14"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9994718488037042, -0.03249651441163183, 0, 0), (0.03249651441163183, 0.9994718488037042, 0, 0), (0, 0, 1, 0), (-0.6801307369280707, -0.007637034352139693, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_015_15"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999880794180108, -0.004882726889554277, 0, 0), (0.004882726889554277, 0.9999880794180108, 0, 0), (0, 0, 1, 0), (0.047594482840477514, 0.01758634296782624, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_017_17"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999811865538019, -0.0061340474770329445, 0, 0), (0.0061340474770329445, 0.9999811865538019, 0, 0), (0, 0, 1, 0), (0.058669479621858756, 0.02230768831982033, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_018_18"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999955181827763, -0.0029939295851177847, 0, 0), (0.0029939295851177847, 0.9999955181827763, 0, 0), (0, 0, 1, 0), (0.009588881128582027, 0.006553063169221218, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_019_19"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999729392949293, -0.0073566757343082045, 0, 0), (0.0073566757343082045, 0.9999729392949293, 0, 0), (0, 0, 1, 0), (-0.1343572266142159, 0.027867358591164404, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_023_23"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9996500319734761, -0.02645398978279189, 0, 0), (0.02645398978279189, 0.9996500319734761, 0, 0), (0, 0, 1, 0), (-0.010199476880565328, 0.15565753102805635, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_024_24"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999917396373567, -0.004064561114441084, 0, 0), (0.004064561114441084, 0.9999917396373567, 0, 0), (0, 0, 1, 0), (0.04059883437992884, 0.0242084563938203, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_025_25"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999793863037393, -0.0064208229688216085, 0, 0), (0.0064208229688216085, 0.9999793863037393, 0, 0), (0, 0, 1, 0), (0.07194427173147133, 0.038353102328297695, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_026_26"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999496874123, -0.0003172147109906505, 0, 0), (0.0003172147109906505, 0.9999999496874123, 0, 0), (0, 0, 1, 0), (0.01481340441669765, 0.0018978201326884658, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_027_27"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999843722222512, -0.005590644978008317, 0, 0), (0.005590644978008317, 0.9999843722222512, 0, 0), (0, 0, 1, 0), (-0.023056580335846455, 0.05158984358427876, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_028_28"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999792376781785, -0.006443928349147188, 0, 0), (0.006443928349147188, 0.9999792376781785, 0, 0), (0, 0, 1, 0), (-0.12222663457416427, 0.040018287681084175, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_029_29"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999955241215753, -0.009461266571937792, 0, 0), (0.009461266571937792, 0.999955241215753, 0, 0), (0, 0, 1, 0), (-0.1730869912608588, 0.05880795191198729, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_031_31"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999091682339196, -0.01347795539950654, 0, 0), (0.01347795539950654, 0.9999091682339196, 0, 0), (0, 0, 1, 0), (-0.2966048943436048, 0.053673542965597676, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_033_33"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999990286937398, -0.00440749711974041, 0, 0), (0.00440749711974041, 0.999990286937398, 0, 0), (0, 0, 1, 0), (-0.0912582884524511, 0.028057583869355085, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_039_39"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999988922369679, -0.0014884639186094667, 0, 0), (0.0014884639186094667, 0.9999988922369679, 0, 0), (0, 0, 1, 0), (-0.0015819328815016576, -0.015640745616339657, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_040_40"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998924443253486, -0.014666280410504674, 0, 0), (0.014666280410504674, 0.9998924443253486, 0, 0), (0, 0, 1, 0), (0.18184670736366076, 0.013001519442923382, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_041_41"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999345497307459, -0.011440990113204428, 0, 0), (0.011440990113204428, 0.9999345497307459, 0, 0), (0, 0, 1, 0), (0.15280296217048317, 0.06661528820578155, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_042_42"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999797719676033, -0.006360476052940834, 0, 0), (0.006360476052940834, 0.9999797719676033, 0, 0), (0, 0, 1, 0), (0.0828007483884472, 0.019090859635987556, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_043_43"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999970824241257, -0.007638760780459811, 0, 0), (0.007638760780459811, 0.999970824241257, 0, 0), (0, 0, 1, 0), (0.09907860739576169, -0.015522012731425505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_045_45"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999995951366396, -0.002845566870874911, 0, 0), (0.002845566870874911, 0.999995951366396, 0, 0), (0, 0, 1, 0), (0.020892536258125816, -0.029655498788121015, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_047_47"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999997086891079, 0.0007632965998574986, 0, 0), (-0.0007632965998574986, 0.9999997086891079, 0, 0), (0, 0, 1, 0), (-0.0030466263982791286, 0.014100711145704992, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_048_48"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999998306164105, -0.0005820370696008486, 0, 0), (0.0005820370696008486, 0.9999998306164105, 0, 0), (0, 0, 1, 0), (0.015534120141209473, 0.007558819130171646, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_050_50"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999982286155471, -0.0018822236232623902, 0, 0), (0.0018822236232623902, 0.9999982286155471, 0, 0), (0, 0, 1, 0), (0.03662131985049566, 0.019062652321745865, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_051_51"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999963947598839, -0.008491378129988314, 0, 0), (0.008491378129988314, 0.999963947598839, 0, 0), (0, 0, 1, 0), (-0.04509961805666407, 0.05076743279007179, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_054_54"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999893352898667, 0.004618366218772703, 0, 0), (-0.004618366218772703, 0.9999893352898667, 0, 0), (0, 0, 1, 0), (0.05943219618422724, 0.0376339535874628, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_057_57"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998695859425226, -0.01614964727566635, 0, 0), (0.01614964727566635, 0.9998695859425226, 0, 0), (0, 0, 1, 0), (-0.22650759499918038, -0.2431721290296167, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_058_58"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9998373644498052, 0.01803454047286345, 0, 0), (-0.01803454047286345, 0.9998373644498052, 0, 0), (0, 0, 1, 0), (0.30711867639687185, -0.008835819319187976, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_059_59"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999549811324321, -0.00948871479376167, 0, 0), (0.00948871479376167, 0.9999549811324321, 0, 0), (0, 0, 1, 0), (-0.16876301755607548, -0.00822317810383666, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_061_61"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999553476447692, -0.009450011461826897, 0, 0), (0.009450011461826897, 0.9999553476447692, 0, 0), (0, 0, 1, 0), (-0.20950964171556907, -0.021013506303223295, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_062_62"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999946789014, 0.00010316102527711738, 0, 0), (-0.00010316102527711738, 0.9999999946789014, 0, 0), (0, 0, 1, 0), (0.0020553200200410515, -0.039905083615273895, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_065_65"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9996129699373804, -0.02781924393239003, 0, 0), (0.02781924393239003, 0.9996129699373804, 0, 0), (0, 0, 1, 0), (-0.6066694174266036, 0.1468518216248924, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_066_66"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999825162851439, -0.0059133006038927065, 0, 0), (0.0059133006038927065, 0.9999825162851439, 0, 0), (0, 0, 1, 0), (0.0669016707428427, 0.021380983531859243, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_067_67"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999897262258395, -0.004532928718894338, 0, 0), (0.004532928718894338, 0.9999897262258395, 0, 0), (0, 0, 1, 0), (-0.02839720715608962, 0.003687867722071303, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_068_68"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999475979001032, -0.010237258119897829, 0, 0), (0.010237258119897829, 0.9999475979001032, 0, 0), (0, 0, 1, 0), (0.1515369245333673, 0.05470902905830677, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_071_71"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999996236978728, 0.0027433607826382158, 0, 0), (-0.0027433607826382158, 0.999996236978728, 0, 0), (0, 0, 1, 0), (0.03993051059187596, -0.017651236595479958, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_072_72"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999759297655533, -0.006938291541666393, 0, 0), (0.006938291541666393, 0.9999759297655533, 0, 0), (0, 0, 1, 0), (-0.007103338036428042, 0.059123289363845366, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "wall_fill_073_73"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999112406100078, -0.013323321723774208, 0, 0), (0.013323321723774208, 0.9999112406100078, 0, 0), (0, 0, 1, 0), (0.150972724462199, 0.08055186328059882, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "header_074_74"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999780193542385, -0.006630294742636764, 0, 0), (0.006630294742636764, 0.9999780193542385, 0, 0), (0, 0, 1, 0), (-0.13488398716453576, 0.02532563793813125, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "door_0_0_188"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999780193542385, -0.006630294742636764, 0, 0), (0.006630294742636764, 0.9999780193542385, 0, 0), (0, 0, 1, 0), (-0.13488398716453576, 0.02532563793813125, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "door_0_1_189"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999780193542385, -0.006630294742636764, 0, 0), (0.006630294742636764, 0.9999780193542385, 0, 0), (0, 0, 1, 0), (-0.13488398716453576, 0.02532563793813125, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "jamb_fill_075_75"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999670827760485, 0.025656112812871588, 0, 0), (-0.025656112812871588, 0.999670827760485, 0, 0), (0, 0, 1, 0), (0.29826846701529597, -0.1570973201352288, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "header_076_76"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999972417940142, -0.007427203979012978, 0, 0), (0.007427203979012978, 0.999972417940142, 0, 0), (0, 0, 1, 0), (-0.15174968160268598, 0.046213569630142004, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "door_1_0_190"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999972417940142, -0.007427203979012978, 0, 0), (0.007427203979012978, 0.999972417940142, 0, 0), (0, 0, 1, 0), (-0.15174968160268598, 0.046213569630142004, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "door_1_1_191"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999972417940142, -0.007427203979012978, 0, 0), (0.007427203979012978, 0.999972417940142, 0, 0), (0, 0, 1, 0), (-0.15174968160268598, 0.046213569630142004, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "gap_fill_jog_154_154"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999046284850277, 0.013810645684354512, 0, 0), (-0.013810645684354512, 0.9999046284850277, 0, 0), (0, 0, 1, 0), (-0.22176525582339401, -0.11103936986464724, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "gap_fill_159_159"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999999491848682, -0.0003187950138626783, 0, 0), (0.0003187950138626783, 0.9999999491848682, 0, 0), (0, 0, 1, 0), (-0.03215800466490526, 0.017927746457718996, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "gap_fill_162_162"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999965901671511, 0.0026114467390429223, 0, 0), (-0.0026114467390429223, 0.9999965901671511, 0, 0), (0, 0, 1, 0), (-0.0727696048739439, 0.0008961888199685575, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "gap_fill_169_169"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999438175098924, -0.010600086025264103, 0, 0), (0.010600086025264103, 0.9999438175098924, 0, 0), (0, 0, 1, 0), (0.13822831351880177, 0.01454647734984249, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "gap_fill_170_170"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999998295114836, -0.0005839323624084997, 0, 0), (0.0005839323624084997, 0.9999998295114836, 0, 0), (0, 0, 1, 0), (-0.0010499334854684461, 0.007622059485115074, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "diagonal_0_182"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999985034878155, -0.0017300352971574963, 0, 0), (0.0017300352971574963, 0.9999985034878155, 0, 0), (0, 0, 1, 0), (0.011164898792245026, -0.002846422827828654, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            over "column_0_183"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9994890731621561, -0.031962362701373724, 0, 0), (0.031962362701373724, 0.9994890731621561, 0, 0), (0, 0, 1, 0), (0.012842322360475222, -0.47570517383783506, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "column_1_184"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999992847394157, 0.001196043752157311, 0, 0), (-0.001196043752157311, 0.9999992847394157, 0, 0), (0, 0, 1, 0), (-0.010891869452304803, -0.031689095285765134, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "column_2_185"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999924327668805, -0.003890296772206497, 0, 0), (0.003890296772206497, 0.9999924327668805, 0, 0), (0, 0, 1, 0), (0.015920944400847403, 0.017533570389190345, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "column_3_186"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999979643177762, 0.002017761210768607, 0, 0), (-0.002017761210768607, 0.9999979643177762, 0, 0), (0, 0, 1, 0), (0.019918091103377833, -0.011873416146020332, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_header_B_SouthRooms_225"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_0_m7450_226"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_0_m6225_227"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_1_m6225_229"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_1_m5000_230"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_2_m5000_232"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_2_m4050_233"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_B_SouthRooms_2_234"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_3_m4050_235"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_3_m2625_236"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_4_m2625_238"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_4_m1200_239"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_5_m1200_241"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_5_m150_242"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_B_SouthRooms_5_243"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_6_m150_244"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_6_1107_245"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_7_1107_247"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_7_2363_248"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_8_2363_250"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_B_SouthRooms_8_3620_251"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_header_D_GlassDoorCorridor_263"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_0_m13000_264"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_0_m11883_265"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_0_266"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_1_m11883_267"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_1_m10767_268"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_1_269"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_2_m10767_270"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_2_m9650_271"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_2_272"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_3_m9650_273"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_3_m8570_274"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_3_275"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_4_m8570_276"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_4_m7470_277"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_4_278"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_5_m7470_279"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_5_m6200_280"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_5_281"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_6_m6200_282"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_6_m5130_283"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_6_284"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_7_m5130_285"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_D_GlassDoorCorridor_7_m4000_286"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_D_GlassDoorCorridor_7_287"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_header_F_RobotRoomNorth_298"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_0_m12070_299"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_0_m11006_300"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_F_RobotRoomNorth_0_301"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_1_m11006_302"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_1_m9942_303"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_F_RobotRoomNorth_1_304"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_2_m9942_305"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_2_m8878_306"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_F_RobotRoomNorth_2_307"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_3_m8878_308"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_3_m7814_309"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_F_RobotRoomNorth_3_310"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_4_m7814_311"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_F_RobotRoomNorth_4_m6750_312"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_F_RobotRoomNorth_4_313"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_header_G_CareRoomWest_314"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_G_CareRoomWest_0_16219_315"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_G_CareRoomWest_0_16850_316"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_G_CareRoomWest_0_317"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_G_CareRoomWest_1_16850_318"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "glass_post_G_CareRoomWest_1_18300_319"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+
+            over "doorway_head_G_CareRoomWest_1_320"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit", "xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        over "Openings"
+        {
+            over "Doors"
+            {
+                over "Door_00"
+                {
+                    matrix4d xformOp:transform:scanfit = ( (0.9999780193542385, -0.006630294742636764, 0, 0), (0.006630294742636764, 0.9999780193542385, 0, 0), (0, 0, 1, 0), (-0.13488398716453576, 0.02532563793813125, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+                }
+
+                over "Door_01"
+                {
+                    matrix4d xformOp:transform:scanfit = ( (0.999972417940142, -0.007427203979012978, 0, 0), (0.007427203979012978, 0.999972417940142, 0, 0), (0, 0, 1, 0), (-0.15174968160268598, 0.046213569630142004, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+                }
+            }
+        }
+
+        over "Columns"
+        {
+            over "C00"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9994890731621561, -0.031962362701373724, 0, 0), (0.031962362701373724, 0.9994890731621561, 0, 0), (0, 0, 1, 0), (0.012842322360475222, -0.47570517383783506, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "C01"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999992847394157, 0.001196043752157311, 0, 0), (-0.001196043752157311, 0.9999992847394157, 0, 0), (0, 0, 1, 0), (-0.010891869452304803, -0.031689095285765134, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "C02"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999924327668805, -0.003890296772206497, 0, 0), (0.003890296772206497, 0.9999924327668805, 0, 0), (0, 0, 1, 0), (0.015920944400847403, 0.017533570389190345, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "C03"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999979643177762, 0.002017761210768607, 0, 0), (-0.002017761210768607, 0.9999979643177762, 0, 0), (0, 0, 1, 0), (0.019918091103377833, -0.011873416146020332, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+        }
+
+        over "Glass"
+        {
+            over "B_SouthRooms"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999733242665827, -0.007304160132407124, 0, 0), (0.007304160132407124, 0.9999733242665827, 0, 0), (0, 0, 1, 0), (0.11301589384101618, -0.045531660388542505, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "D_GlassDoorCorridor"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999832783022452, -0.005783002325300317, 0, 0), (0.005783002325300317, 0.9999832783022452, 0, 0), (0, 0, 1, 0), (0.05767145080013947, -0.01833267201452138, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "F_RobotRoomNorth"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.9999502717378312, -0.009972665212337252, 0, 0), (0.009972665212337252, 0.9999502717378312, 0, 0), (0, 0, 1, 0), (0.0010734754848940042, -0.09246960828349055, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+
+            over "G_CareRoomWest"
+            {
+                matrix4d xformOp:transform:scanfit = ( (0.999979052482297, -0.006472603541660854, 0, 0), (0.006472603541660854, 0.999979052482297, 0, 0), (0, 0, 1, 0), (-0.1852772117353565, -0.014908356360798791, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:scanfit"]
+            }
+        }
+    }
+}
+

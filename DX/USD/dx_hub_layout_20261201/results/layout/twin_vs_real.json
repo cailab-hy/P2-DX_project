@@ -1,0 +1,1570 @@
+[
+ {
+  "name": "Walls/wall_000",
+  "cx": -12.226011094291438,
+  "cy": -3.9427167610457237,
+  "seen": true,
+  "signed_cm": -2.98,
+  "face_cov": 0.829,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_001",
+  "cx": -12.20853497753167,
+  "cy": -12.76220861446023,
+  "seen": false,
+  "signed_cm": 3.52,
+  "face_cov": 0.289,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_002",
+  "cx": -12.09854945708927,
+  "cy": 14.086084382484461,
+  "seen": true,
+  "signed_cm": 0.34,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_003",
+  "cx": -12.061437234966041,
+  "cy": 21.075076506165058,
+  "seen": true,
+  "signed_cm": -0.15,
+  "face_cov": 0.778,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_005",
+  "cx": -4.2781222879912955,
+  "cy": 19.98608378548502,
+  "seen": true,
+  "signed_cm": 0.96,
+  "face_cov": 0.914,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_006",
+  "cx": -0.740536005790532,
+  "cy": -12.94825539533895,
+  "seen": true,
+  "signed_cm": 0.75,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_007",
+  "cx": -0.7028861114155592,
+  "cy": -3.9341164575568386,
+  "seen": true,
+  "signed_cm": -0.01,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_008",
+  "cx": -0.591903827005526,
+  "cy": 14.533067731720621,
+  "seen": true,
+  "signed_cm": 0.16,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_009",
+  "cx": -0.483696241049269,
+  "cy": 21.011919099499377,
+  "seen": true,
+  "signed_cm": 1.5,
+  "face_cov": 0.806,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_010",
+  "cx": -0.06566218660493094,
+  "cy": -15.526410830159389,
+  "seen": true,
+  "signed_cm": 2.24,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_011",
+  "cx": 0.09951099426052175,
+  "cy": -13.20634834408677,
+  "seen": true,
+  "signed_cm": -0.14,
+  "face_cov": 0.838,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_012",
+  "cx": 0.10947663241553993,
+  "cy": -3.7704160114204295,
+  "seen": true,
+  "signed_cm": 3.29,
+  "face_cov": 0.713,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_014",
+  "cx": 0.20404512126041607,
+  "cy": 20.998892083181236,
+  "seen": true,
+  "signed_cm": -0.19,
+  "face_cov": 0.835,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_015",
+  "cx": 3.630931100127323,
+  "cy": -8.475910163001641,
+  "seen": true,
+  "signed_cm": 1.22,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_016",
+  "cx": 3.6322378665938664,
+  "cy": -22.467136684832028,
+  "seen": false,
+  "signed_cm": -3.79,
+  "face_cov": 0.252,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_017",
+  "cx": 3.6331763165922957,
+  "cy": -19.75820420990623,
+  "seen": true,
+  "signed_cm": -6.34,
+  "face_cov": 0.947,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_018",
+  "cx": 3.6349347379061014,
+  "cy": -15.672594124549066,
+  "seen": true,
+  "signed_cm": -3.79,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_019",
+  "cx": 3.702375681196594,
+  "cy": 13.891390808637157,
+  "seen": true,
+  "signed_cm": -3.18,
+  "face_cov": 0.999,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_020",
+  "cx": 3.743515933841489,
+  "cy": 20.931080527161942,
+  "seen": true,
+  "signed_cm": -0.15,
+  "face_cov": 0.886,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_021",
+  "cx": 4.783589120419382,
+  "cy": 21.55253461892957,
+  "seen": true,
+  "signed_cm": 2.22,
+  "face_cov": 0.766,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_022",
+  "cx": 5.883068122941956,
+  "cy": 21.674694963064056,
+  "seen": true,
+  "signed_cm": 0.69,
+  "face_cov": 0.758,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_023",
+  "cx": 5.884324368317467,
+  "cy": 0.8973033505574157,
+  "seen": true,
+  "signed_cm": -0.6,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_024",
+  "cx": 5.979920260266017,
+  "cy": -8.259558761014276,
+  "seen": true,
+  "signed_cm": -0.74,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_025",
+  "cx": 5.987854839652025,
+  "cy": -17.715457809919908,
+  "seen": true,
+  "signed_cm": 4.04,
+  "face_cov": 0.98,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_026",
+  "cx": 5.997229694555283,
+  "cy": 4.293542671265117,
+  "seen": true,
+  "signed_cm": -1.32,
+  "face_cov": 0.999,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_027",
+  "cx": 5.998795682102978,
+  "cy": 7.6700089666439855,
+  "seen": true,
+  "signed_cm": -1.96,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_028",
+  "cx": 6.119913280547005,
+  "cy": 9.762717858393554,
+  "seen": true,
+  "signed_cm": 5.49,
+  "face_cov": 0.982,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_029",
+  "cx": 6.121112465195787,
+  "cy": 16.421284114936693,
+  "seen": true,
+  "signed_cm": 1.43,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_030",
+  "cx": 6.119208142625822,
+  "cy": 20.69566414732738,
+  "seen": true,
+  "signed_cm": 0.24,
+  "face_cov": 0.938,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_031",
+  "cx": 6.117899863469489,
+  "cy": 22.36169799658547,
+  "seen": true,
+  "signed_cm": -0.84,
+  "face_cov": 0.568,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_032",
+  "cx": 6.160098234894526,
+  "cy": 6.922955164789364,
+  "seen": true,
+  "signed_cm": -0.02,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_033",
+  "cx": 6.316523940834584,
+  "cy": 19.7075810217238,
+  "seen": true,
+  "signed_cm": 0.41,
+  "face_cov": 0.987,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_034",
+  "cx": 12.061219569769298,
+  "cy": 13.922367819327267,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_035",
+  "cx": 12.654926613498708,
+  "cy": 10.715418428129347,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_036",
+  "cx": 6.03344774427784,
+  "cy": -21.748960277861556,
+  "seen": false,
+  "signed_cm": 4.85,
+  "face_cov": 0.105,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_037",
+  "cx": -7.53163870669231,
+  "cy": -15.261933705285486,
+  "seen": true,
+  "signed_cm": 0.09,
+  "face_cov": 0.993,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_038",
+  "cx": 6.0973251339016326,
+  "cy": -14.781061408549336,
+  "seen": true,
+  "signed_cm": 2.39,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_039",
+  "cx": 9.920588485572727,
+  "cy": -14.650485460473687,
+  "seen": true,
+  "signed_cm": -3.05,
+  "face_cov": 0.383,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_040",
+  "cx": -0.32186735687817153,
+  "cy": -13.392577458078794,
+  "seen": true,
+  "signed_cm": -1.85,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_041",
+  "cx": 9.95803912093242,
+  "cy": -13.345574702993726,
+  "seen": true,
+  "signed_cm": 3.8,
+  "face_cov": 0.693,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_042",
+  "cx": 1.8663547623528915,
+  "cy": -13.006113062084806,
+  "seen": true,
+  "signed_cm": -0.57,
+  "face_cov": 0.87,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_043",
+  "cx": -8.017031886653779,
+  "cy": -12.954830473786062,
+  "seen": true,
+  "signed_cm": -4.12,
+  "face_cov": 0.993,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_044",
+  "cx": -12.753109074552762,
+  "cy": -12.53316948219007,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_045",
+  "cx": -8.535460083492218,
+  "cy": -7.361412530252742,
+  "seen": true,
+  "signed_cm": -0.93,
+  "face_cov": 0.469,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_046",
+  "cx": -12.73963699223901,
+  "cy": -4.361879895623281,
+  "seen": false,
+  "signed_cm": 0.94,
+  "face_cov": 0.124,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_047",
+  "cx": 1.8424716654242663,
+  "cy": -3.9755223498962424,
+  "seen": true,
+  "signed_cm": 1.35,
+  "face_cov": 0.896,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_048",
+  "cx": -0.30232477822094495,
+  "cy": -3.5463793645296646,
+  "seen": true,
+  "signed_cm": 0.71,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_049",
+  "cx": -12.546358444432258,
+  "cy": -3.5222141007085,
+  "seen": true,
+  "signed_cm": -0.17,
+  "face_cov": 0.367,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_050",
+  "cx": 6.2525750133037326,
+  "cy": -1.4248853491698037,
+  "seen": true,
+  "signed_cm": -0.8,
+  "face_cov": 0.996,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_051",
+  "cx": 9.340796207476188,
+  "cy": 7.834986667003075,
+  "seen": true,
+  "signed_cm": -2.08,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_052",
+  "cx": -0.22577046617395213,
+  "cy": 12.7586265979504,
+  "seen": true,
+  "signed_cm": 0.03,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_053",
+  "cx": 12.358069847831231,
+  "cy": 13.577757802576656,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_054",
+  "cx": -12.64778951733019,
+  "cy": 13.659954998413568,
+  "seen": true,
+  "signed_cm": 1.41,
+  "face_cov": 0.91,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_055",
+  "cx": 12.575445813650287,
+  "cy": 14.261177095194535,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_056",
+  "cx": -0.22625210208934446,
+  "cy": 14.330386305446916,
+  "seen": true,
+  "signed_cm": 0.17,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_057",
+  "cx": -12.650572920334223,
+  "cy": 14.506214075950032,
+  "seen": true,
+  "signed_cm": -3.53,
+  "face_cov": 0.849,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_058",
+  "cx": -0.6244590117042096,
+  "cy": 16.237441243150155,
+  "seen": true,
+  "signed_cm": -2.31,
+  "face_cov": 0.896,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_059",
+  "cx": 2.0854432601505715,
+  "cy": 16.234309353486804,
+  "seen": true,
+  "signed_cm": -1.92,
+  "face_cov": 0.882,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_060",
+  "cx": 9.578913103833196,
+  "cy": 18.685968172643825,
+  "seen": true,
+  "signed_cm": 0.0,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_061",
+  "cx": -0.13201270937792775,
+  "cy": 20.433775455920397,
+  "seen": true,
+  "signed_cm": 1.66,
+  "face_cov": 0.998,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_062",
+  "cx": -12.546086308245338,
+  "cy": 20.52977302164979,
+  "seen": true,
+  "signed_cm": 3.24,
+  "face_cov": 0.81,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_063",
+  "cx": -4.2643018841615765,
+  "cy": 21.480620296321643,
+  "seen": true,
+  "signed_cm": 3.48,
+  "face_cov": 0.667,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_064",
+  "cx": -4.269710204771836,
+  "cy": 21.56397068204645,
+  "seen": true,
+  "signed_cm": 4.96,
+  "face_cov": 0.669,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_065",
+  "cx": 6.189324320525107,
+  "cy": 21.85961002322595,
+  "seen": true,
+  "signed_cm": 3.2,
+  "face_cov": 0.398,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/wall_fill_066",
+  "cx": 3.6313543648980824,
+  "cy": -17.019848116883946,
+  "seen": true,
+  "signed_cm": -3.44,
+  "face_cov": 0.989,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_fill_067",
+  "cx": 6.120648026195417,
+  "cy": 19.693494984763014,
+  "seen": true,
+  "signed_cm": 6.08,
+  "face_cov": 0.993,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_fill_068",
+  "cx": 6.719862347437992,
+  "cy": -14.7826362956616,
+  "seen": true,
+  "signed_cm": -1.39,
+  "face_cov": 0.612,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_fill_069",
+  "cx": 10.081171922721998,
+  "cy": -14.779170724850731,
+  "seen": false,
+  "signed_cm": 4.71,
+  "face_cov": 0.146,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_fill_070",
+  "cx": 11.781449942690612,
+  "cy": -14.78186844110285,
+  "seen": false
+ },
+ {
+  "name": "Walls/wall_fill_071",
+  "cx": -0.035861173520279246,
+  "cy": 16.23423006668133,
+  "seen": true,
+  "signed_cm": -1.6,
+  "face_cov": 0.952,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/wall_fill_072",
+  "cx": 5.9963776162784725,
+  "cy": 6.964772186925232,
+  "seen": true,
+  "signed_cm": 3.45,
+  "face_cov": 0.999,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/wall_fill_073",
+  "cx": 6.111952225557171,
+  "cy": -12.191398626205745,
+  "seen": true,
+  "signed_cm": 1.17,
+  "face_cov": 0.99,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/header_074",
+  "cx": 3.7469206727922195,
+  "cy": 18.082522022756468,
+  "seen": true,
+  "signed_cm": 1.12,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/jamb_fill_075",
+  "cx": 6.114172956148041,
+  "cy": 13.506163535636311,
+  "seen": true,
+  "signed_cm": 4.93,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/header_076",
+  "cx": 6.127157310831453,
+  "cy": 12.55026085987687,
+  "seen": true,
+  "signed_cm": 5.01,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_077",
+  "cx": 13.227502707474624,
+  "cy": -13.996025415960547,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_079",
+  "cx": 12.845752861843764,
+  "cy": -13.969838410692807,
+  "seen": true,
+  "signed_cm": 7.67,
+  "face_cov": 0.806,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_080",
+  "cx": 12.866727228723228,
+  "cy": -14.062519409836368,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_082",
+  "cx": 13.219121887099204,
+  "cy": 16.478164441492048,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_084",
+  "cx": 12.848861917574942,
+  "cy": 16.455840837125844,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_ledge_085",
+  "cx": 12.835112679202494,
+  "cy": 16.65082069153883,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_087",
+  "cx": -13.258002780033483,
+  "cy": -9.947228384341248,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_089",
+  "cx": -12.967076760781813,
+  "cy": -9.95638830428652,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_ledge_090",
+  "cx": -12.944538370788313,
+  "cy": -9.850754248809169,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_092",
+  "cx": -13.262106609859233,
+  "cy": -5.795936390202365,
+  "seen": false,
+  "signed_cm": 7.9,
+  "face_cov": 0.008,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_wall_094",
+  "cx": -12.969760201790525,
+  "cy": -5.878826349996252,
+  "seen": true,
+  "signed_cm": -1.63,
+  "face_cov": 0.664,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_095",
+  "cx": -12.943942713811898,
+  "cy": -5.8421793364180665,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_097",
+  "cx": -13.251215284382878,
+  "cy": -2.1155578315478984,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_099",
+  "cx": -12.975228551550014,
+  "cy": -2.0729576274742354,
+  "seen": true,
+  "signed_cm": -2.47,
+  "face_cov": 0.521,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_100",
+  "cx": -12.974544347386798,
+  "cy": -1.957383625793297,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_102",
+  "cx": -13.257451645744416,
+  "cy": 2.292652194524777,
+  "seen": false,
+  "signed_cm": 0.01,
+  "face_cov": 0.178,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_wall_104",
+  "cx": -12.96942634283391,
+  "cy": 2.2445447310191895,
+  "seen": true,
+  "signed_cm": 0.45,
+  "face_cov": 0.971,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_105",
+  "cx": -12.941096512021907,
+  "cy": 2.355677788563589,
+  "seen": true,
+  "signed_cm": -0.74,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_107",
+  "cx": -13.255500653565216,
+  "cy": 9.637060469438367,
+  "seen": false,
+  "signed_cm": 2.46,
+  "face_cov": 0.156,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_wall_109",
+  "cx": -12.973126858976329,
+  "cy": 9.585896344641368,
+  "seen": true,
+  "signed_cm": 4.14,
+  "face_cov": 0.998,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_110",
+  "cx": -12.961433695374028,
+  "cy": 9.559845162938673,
+  "seen": true,
+  "signed_cm": 0.36,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_112",
+  "cx": -13.25647125042428,
+  "cy": 17.395015782105013,
+  "seen": false,
+  "signed_cm": 9.62,
+  "face_cov": 0.014,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_wall_114",
+  "cx": -12.97064213845596,
+  "cy": 17.590078445993267,
+  "seen": false,
+  "signed_cm": 11.75,
+  "face_cov": 0.188,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/sill_ledge_115",
+  "cx": -12.964947223532125,
+  "cy": 17.568053123344086,
+  "seen": true,
+  "signed_cm": 1.83,
+  "face_cov": 0.959,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_117",
+  "cx": -8.240851698382288,
+  "cy": 21.594541744888428,
+  "seen": false,
+  "signed_cm": 1.18,
+  "face_cov": 0.065,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_wall_119",
+  "cx": -8.113355899620798,
+  "cy": 21.296747994912465,
+  "seen": true,
+  "signed_cm": 2.6,
+  "face_cov": 0.982,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_ledge_120",
+  "cx": -8.117982092019771,
+  "cy": 21.285284223303606,
+  "seen": true,
+  "signed_cm": -0.81,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_122",
+  "cx": -2.290583589321323,
+  "cy": 21.59441704348093,
+  "seen": false,
+  "signed_cm": 9.94,
+  "face_cov": 0.018,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_wall_124",
+  "cx": -2.3557566355984805,
+  "cy": 21.29868968083167,
+  "seen": true,
+  "signed_cm": 3.09,
+  "face_cov": 0.769,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_ledge_125",
+  "cx": -2.1791766113043947,
+  "cy": 21.276151880943843,
+  "seen": true,
+  "signed_cm": 0.66,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_127",
+  "cx": 1.9941896599713531,
+  "cy": 21.59884401179053,
+  "seen": false,
+  "signed_cm": 10.73,
+  "face_cov": 0.06,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_wall_129",
+  "cx": 1.980769453495034,
+  "cy": 21.28919672486196,
+  "seen": true,
+  "signed_cm": 5.1,
+  "face_cov": 0.741,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_ledge_130",
+  "cx": 1.8733416214333054,
+  "cy": 21.31222621273813,
+  "seen": true,
+  "signed_cm": -0.62,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/exterior_below_sill_132",
+  "cx": 4.298309483931463,
+  "cy": 21.596871367900132,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_134",
+  "cx": 4.27243120011732,
+  "cy": 21.286999438166003,
+  "seen": false,
+  "signed_cm": 2.93,
+  "face_cov": 0.089,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_ledge_135",
+  "cx": 4.18826767283786,
+  "cy": 21.22911742215882,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_137",
+  "cx": 5.326406796093582,
+  "cy": 21.60071111415603,
+  "seen": false,
+  "signed_cm": -0.73,
+  "face_cov": 0.293,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/sill_wall_139",
+  "cx": 5.311228270383095,
+  "cy": 21.293359579472448,
+  "seen": false,
+  "signed_cm": 0.41,
+  "face_cov": 0.188,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/sill_ledge_140",
+  "cx": 5.312742047532732,
+  "cy": 21.230034116067653,
+  "seen": false
+ },
+ {
+  "name": "Walls/exterior_below_sill_142",
+  "cx": 4.84329390967858,
+  "cy": -21.753790184807627,
+  "seen": false
+ },
+ {
+  "name": "Walls/sill_wall_144",
+  "cx": 4.789224553307617,
+  "cy": -21.390873023719426,
+  "seen": true,
+  "signed_cm": 0.04,
+  "face_cov": 0.976,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/sill_ledge_145",
+  "cx": 4.923084757762008,
+  "cy": -21.33629898489232,
+  "seen": true,
+  "signed_cm": -2.62,
+  "face_cov": 0.966,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_147",
+  "cx": 6.011431023404734,
+  "cy": 21.340965782013726,
+  "seen": true,
+  "signed_cm": -1.8,
+  "face_cov": 0.775,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_148",
+  "cx": 6.011303081094656,
+  "cy": 21.866732749071115,
+  "seen": true,
+  "signed_cm": 1.59,
+  "face_cov": 0.464,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_149",
+  "cx": 5.941437535143615,
+  "cy": 2.0546219103769783,
+  "seen": true,
+  "signed_cm": -0.0,
+  "face_cov": 0.914,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_150",
+  "cx": 6.077750994136564,
+  "cy": 6.493851179377881,
+  "seen": true,
+  "signed_cm": -1.49,
+  "face_cov": 0.845,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_151",
+  "cx": 6.081855934437326,
+  "cy": 7.387221843680168,
+  "seen": true,
+  "signed_cm": -0.3,
+  "face_cov": 0.817,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_152",
+  "cx": 6.2109742193417325,
+  "cy": 19.2756383629254,
+  "seen": true,
+  "signed_cm": 0.28,
+  "face_cov": 0.678,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_153",
+  "cx": 6.2193888066420335,
+  "cy": 20.12167005955891,
+  "seen": true,
+  "signed_cm": 0.42,
+  "face_cov": 0.825,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_154",
+  "cx": 6.1032163052846515,
+  "cy": -14.723311536965895,
+  "seen": true,
+  "signed_cm": 1.74,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_155",
+  "cx": 0.09986685689492315,
+  "cy": -13.193271842416197,
+  "seen": true,
+  "signed_cm": -1.01,
+  "face_cov": 0.814,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_156",
+  "cx": -12.214153026709495,
+  "cy": -12.752048895546666,
+  "seen": false,
+  "signed_cm": 3.03,
+  "face_cov": 0.24,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_jog_157",
+  "cx": 0.10797153758452825,
+  "cy": -3.767389437247155,
+  "seen": true,
+  "signed_cm": 2.91,
+  "face_cov": 0.703,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_158",
+  "cx": 3.632014784877543,
+  "cy": -21.734719747886075,
+  "seen": true,
+  "signed_cm": -2.77,
+  "face_cov": 0.647,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_159",
+  "cx": 3.7072305125289757,
+  "cy": 16.813235523621337,
+  "seen": true,
+  "signed_cm": -1.81,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_160",
+  "cx": 5.979568490738165,
+  "cy": -4.831076264292531,
+  "seen": true,
+  "signed_cm": 2.17,
+  "face_cov": 0.75,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_161",
+  "cx": 5.988585564836725,
+  "cy": -21.25529415026489,
+  "seen": false,
+  "signed_cm": -1.55,
+  "face_cov": 0.017,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_162",
+  "cx": 6.116161165856356,
+  "cy": 7.606887498025073,
+  "seen": true,
+  "signed_cm": 8.3,
+  "face_cov": 0.864,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_163",
+  "cx": 6.116542944621666,
+  "cy": 21.619078269004714,
+  "seen": true,
+  "signed_cm": -2.64,
+  "face_cov": 0.8,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_164",
+  "cx": 12.65637853251605,
+  "cy": 13.90960090211668,
+  "seen": false
+ },
+ {
+  "name": "Walls/gap_fill_165",
+  "cx": 6.117520247632825,
+  "cy": -12.969696371099099,
+  "seen": false,
+  "signed_cm": 6.6,
+  "face_cov": 0.169,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_166",
+  "cx": 6.076614573433418,
+  "cy": 6.920614182312089,
+  "seen": true,
+  "signed_cm": 0.03,
+  "face_cov": 0.867,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_167",
+  "cx": 6.21892394616836,
+  "cy": 18.99535827846127,
+  "seen": true,
+  "signed_cm": -0.26,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_168",
+  "cx": 6.209692187617383,
+  "cy": 19.703096215427703,
+  "seen": true,
+  "signed_cm": -0.44,
+  "face_cov": 0.853,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_169",
+  "cx": -0.3235612818501409,
+  "cy": -13.20032399600086,
+  "seen": true,
+  "signed_cm": -1.86,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_170",
+  "cx": -0.3047160646383249,
+  "cy": -3.7584623122650203,
+  "seen": true,
+  "signed_cm": 0.75,
+  "face_cov": 1.0,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_171",
+  "cx": 12.970728080620718,
+  "cy": -14.570980004545342,
+  "seen": false,
+  "signed_cm": 5.33,
+  "face_cov": 0.105,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_172",
+  "cx": 12.993782212578422,
+  "cy": 18.61154427743629,
+  "seen": false
+ },
+ {
+  "name": "Walls/gap_fill_pier_173",
+  "cx": -13.088933084724403,
+  "cy": -4.433474993743203,
+  "seen": false,
+  "signed_cm": -10.89,
+  "face_cov": 0.007,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_174",
+  "cx": -13.09972849869075,
+  "cy": -3.8618271315866535,
+  "seen": false,
+  "signed_cm": -0.13,
+  "face_cov": 0.222,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_175",
+  "cx": -13.088755762625183,
+  "cy": 4.662228310387304,
+  "seen": true,
+  "signed_cm": 2.65,
+  "face_cov": 0.753,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_176",
+  "cx": -13.102814692690947,
+  "cy": 20.462155177163496,
+  "seen": true,
+  "signed_cm": 0.77,
+  "face_cov": 0.383,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_177",
+  "cx": -0.5594219272726169,
+  "cy": 21.42149122237968,
+  "seen": true,
+  "signed_cm": -0.68,
+  "face_cov": 0.54,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_178",
+  "cx": 0.2752968562598693,
+  "cy": 21.41650917971886,
+  "seen": true,
+  "signed_cm": -1.02,
+  "face_cov": 0.52,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_179",
+  "cx": 3.8260915097377146,
+  "cy": 21.430336488012827,
+  "seen": true,
+  "signed_cm": -5.4,
+  "face_cov": 0.513,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_pier_180",
+  "cx": 4.7806487058959055,
+  "cy": 21.425493136848296,
+  "seen": true,
+  "signed_cm": -1.76,
+  "face_cov": 0.359,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/gap_fill_181",
+  "cx": 5.923021218575489,
+  "cy": -0.26159704431107256,
+  "seen": true,
+  "signed_cm": 1.19,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Walls/diagonal_0",
+  "cx": -5.178113359296267,
+  "cy": -2.077895934225,
+  "seen": true,
+  "signed_cm": 0.49,
+  "face_cov": 1.0,
+  "nx": 0.7771459682143964,
+  "ny": 0.629320382705173
+ },
+ {
+  "name": "Walls/kitchen_fridge_niche",
+  "cx": -0.0025684657178533985,
+  "cy": 13.795118647459981,
+  "seen": false,
+  "signed_cm": -0.05,
+  "face_cov": 0.27,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Columns/C00",
+  "cx": -12.64282262730454,
+  "cy": -0.4108081219158371,
+  "seen": true,
+  "signed_cm": -5.84,
+  "face_cov": 0.931,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Columns/C01",
+  "cx": -12.653356600166928,
+  "cy": 5.134430992839604,
+  "seen": true,
+  "signed_cm": -1.63,
+  "face_cov": 1.0,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Columns/C02",
+  "cx": -0.29120928836194226,
+  "cy": 5.058624358312914,
+  "seen": true,
+  "signed_cm": -3.77,
+  "face_cov": 1.0,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Columns/C03",
+  "cx": 5.910353415027103,
+  "cy": -4.185757234603776,
+  "seen": true,
+  "signed_cm": -2.8,
+  "face_cov": 0.96,
+  "nx": -1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Columns/C04",
+  "cx": 6.473428509801027,
+  "cy": 13.954615484663869,
+  "seen": false,
+  "signed_cm": 2.05,
+  "face_cov": 0.0,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Glass/A_RoomPartition",
+  "cx": -0.7701498104746118,
+  "cy": -8.83695797711379,
+  "seen": true,
+  "signed_cm": -0.4,
+  "face_cov": 0.629,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Glass/B_SouthRooms",
+  "cx": -2.235685217497343,
+  "cy": -15.195077814212198,
+  "seen": true,
+  "signed_cm": 0.88,
+  "face_cov": 0.719,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Glass/C_CorridorEast",
+  "cx": 5.9249352840848415,
+  "cy": -2.30813022827403,
+  "seen": true,
+  "signed_cm": 0.12,
+  "face_cov": 0.405,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Glass/D_GlassDoorCorridor",
+  "cx": -3.652486962087812,
+  "cy": -8.469994458250438,
+  "seen": true,
+  "signed_cm": -0.62,
+  "face_cov": 0.564,
+  "nx": 1.0,
+  "ny": 0.0
+ },
+ {
+  "name": "Glass/E_NorthGlassDoor",
+  "cx": -2.5378526582218877,
+  "cy": 16.222423180945245,
+  "seen": true,
+  "signed_cm": -0.11,
+  "face_cov": 0.757,
+  "nx": 0.0,
+  "ny": -1.0
+ },
+ {
+  "name": "Glass/F_RobotRoomNorth",
+  "cx": -9.395185754904299,
+  "cy": -0.2275017710815858,
+  "seen": true,
+  "signed_cm": -0.68,
+  "face_cov": 0.785,
+  "nx": 0.0,
+  "ny": 1.0
+ },
+ {
+  "name": "Glass/G_CareRoomWest",
+  "cx": -4.279923260412406,
+  "cy": 16.75342764049795,
+  "seen": true,
+  "signed_cm": 5.89,
+  "face_cov": 0.735,
+  "nx": -1.0,
+  "ny": 0.0
+ }
+]
