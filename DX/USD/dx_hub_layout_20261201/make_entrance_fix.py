@@ -74,7 +74,7 @@ a0, a1 = cube('glass_header_G_CareRoomWest_314', 0, 0)
 cube('glass_header_G_CareRoomWest_314', a0, a1 + dN)
 
 # kitchen: wall_052 (mesh without ops, collider with ops; parents identity) -> world translate prepended
-W_TARGET = 11.495 + 1.210  # tape 121.0 cm from the counter Section_2 north end (y 11.495). Scan variant: passage-side (outer) edge of the scan band: 5th percentile (x -0.45..0.10, z 0.3-2.2), user 12-01; band median was 12.7146
+W_TARGET = 11.500 + 1.210  # 2026-12-02 (user): tape 121.0 cm from the flush counter Section_2 north end (y 11.500), was 12.705 = 120.5 cm. Scan variant: passage-side (outer) edge of the scan band: 5th percentile (x -0.45..0.10, z 0.3-2.2), user 12-01; band median was 12.7146
 cur_w = world_range(f'{B}/Walls/wall_052')[0][1]
 dW = W_TARGET - cur_w
 for path in (f'{B}/Walls/wall_052', f'{B}/Collision/wall_052_52'):
@@ -536,6 +536,10 @@ def post(w):
 mesh_world('Glass/D_GlassDoorCorridor/Frames', post)
 a, b = world_range(f'{B}/Collision/glass_post_D_GlassDoorCorridor_7_m4000_286')
 box_world('glass_post_D_GlassDoorCorridor_7_m4000_286', x=(a[0], b[0] + .007))
+
+# 2026-12-02 (user: kitchen entrance 121.0): the south end of wall_008 stood 1 cm proud of wall_052 at the corner (scan 12.715): same plane
+wa, wb = world_range(f'{B}/Walls/wall_008')
+mesh_world('Walls/wall_008', set_ends(wa[1], wb[1], W_TARGET, wb[1])); box_world('wall_008_8', y=(W_TARGET, wb[1]))
 lay.Save()
 
 if os.path.exists(SCENE): os.remove(SCENE)
