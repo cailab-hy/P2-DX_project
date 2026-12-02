@@ -469,11 +469,9 @@ def box_tilted(rel, ax, back, e0, f0, e1, f1, extra, z):   # collider with the t
     o.CreateAttribute('xformOpOrder', Sdf.ValueTypeNames.TokenArray, False, Sdf.VariabilityUniform).Set(['xformOp:translate', 'xformOp:rotateZ', 'xformOp:scale'])
 
 
-T129, T109 = (0.281, 21.066, 3.681, 21.028), (5.607, -12.7864, 13.607, -12.7364)   # S1 1206.0 at y 13.2 (tape); scan -12.772 .. -12.722
+T129, T109 = (0.281, 21.066, 3.681, 21.028), (5.607, -12.7744, 13.607, -12.7244)   # tape S1 1206 / D1 67.7 / D2 70.5 balanced (S1 1204.8); scan -12.772 .. -12.722
 mesh_world('Walls/sill_wall_129', tilted(1, 21.116, *T129, 0)); box_tilted('sill_wall_129_129', 1, 21.471, *T129, 0, (0, .783))
 mesh_world('Walls/sill_ledge_130', tilted(1, 21.096, *T129, -.02)); box_tilted('sill_ledge_130_130', 1, 21.471, *T129, -.02, (.783, .813))
-mesh_world('Walls/sill_wall_109', tilted(0, -12.806, *T109, 0)); box_tilted('sill_wall_109_109', 0, -13.131, *T109, 0, (0, .803))
-mesh_world('Walls/sill_ledge_110', tilted(0, -12.786, *T109, .02)); box_tilted('sill_ledge_110_110', 0, -13.131, *T109, .02, (.803, .833))
 mesh_world('Walls/sill_wall_124', set_face(1, 21.116, 21.088)); box_world('sill_wall_124_124', y=(21.088, 21.471))
 mesh_world('Walls/sill_ledge_125', set_face(1, 21.096, 21.068)); box_world('sill_ledge_125_125', y=(21.068, 21.471))
 mesh_world('Walls/sill_wall_079', set_face(0, 12.616, 12.537)); box_world('sill_wall_079_79', x=(12.537, 13.091))
@@ -540,6 +538,58 @@ box_world('glass_post_D_GlassDoorCorridor_7_m4000_286', x=(a[0], b[0] + .007))
 # 2026-12-02 (user: kitchen entrance 121.0): the south end of wall_008 stood 1 cm proud of wall_052 at the corner (scan 12.715): same plane
 wa, wb = world_range(f'{B}/Walls/wall_008')
 mesh_world('Walls/wall_008', set_ends(wa[1], wb[1], W_TARGET, wb[1])); box_world('wall_008_8', y=(W_TARGET, wb[1]))
+
+# 2026-12-02 (user tape + photos): hall west window bay 109 / 110 / Window_06. Ledge front 3.5 cm in front of the wall, top 83 (kept 83.3),
+# front board .69 - .833 (scan .66 - .80); from the ledge front: mullion 31.5, glass 44 (sash 34.5 not modelled apart). The window line is
+# tilted like the wall (scan blind plane -13.059 .. -13.018). South ends reach the columns: 109 -> C01, 104 -> C00 (main left gaps after
+# the columns moved to the scan).
+def w109(y): return T109[1] + (y - T109[0]) * (T109[3] - T109[1]) / (T109[2] - T109[0])
+OVER, MULL, GLAS, S109, S104 = .035, .315, .44, 5.555, -.150
+
+
+def bay(old_front, extra, back=None, z_low=None, old_s=5.607, new_s=S109):
+    def f(w):
+        fr = np.abs(w[:, 0] - old_front) < 0.008; lo = np.abs(w[:, 1] - old_s) < 0.008; w[lo, 1] = new_s
+        w[fr, 0] = w109(w[fr, 1]) + extra
+        if back is not None: w[~fr, 0] = back
+        if z_low is not None: w[w[:, 2] < 0.81, 2] = z_low
+        return w
+    return f
+
+
+BACK109 = -13.230
+TT = (S109, w109(S109), 13.607, w109(13.607))
+mesh_world('Walls/sill_wall_109', bay(-12.806, 0)); box_tilted('sill_wall_109_109', 0, -13.131, *TT, 0, (0, .803))
+mesh_world('Walls/sill_ledge_110', bay(-12.786, OVER, BACK109, .690)); box_tilted('sill_ledge_110_110', 0, BACK109, *TT, OVER, (.690, .833))
+
+
+def window6(kind):
+    def f(w):
+        front = w109(w[:, 1]) + OVER
+        if kind == 'Frame': w[:, 0] = np.where(w[:, 0] > -13.131, front - MULL, front - GLAS - .020)
+        elif kind == 'Glass': w[:, 0] = np.where(w[:, 0] > -13.131, front - GLAS, front - GLAS - .008)
+        else: w[:, 0] = front - MULL + .004 + (w[:, 0] + 13.084)
+        return w
+    return f
+
+
+for kind in ('Frame', 'Glass', 'Blind_Down'): mesh_world(f'Openings/Windows/Window_06/{kind}', window6(kind))
+box_tilted('window_glass_6_198', 0, w109(9.607) + OVER - GLAS - .008, 5.587, w109(5.587), 13.627, w109(13.627), OVER - GLAS, (.833, 2.522))
+def ends104(w): w[np.abs(w[:, 1] + .093) < .008, 1] = S104; return w
+
+
+for nm in ('sill_wall_104', 'sill_ledge_105'):
+    mesh_world(f'Walls/{nm}', ends104); a, b = world_range(f'{B}/Walls/{nm}'); box_world(f'{nm}_{nm[-3:]}', y=(S104, b[1]))
+
+
+def base7(w):
+    w = base6(w)
+    b = w[122 * 24:123 * 24]; k = np.abs(b[:, 1] - 5.607) < .01; b[k, 1] = S109; b[k, 0] += w109(S109) - w109(5.607)
+    b = w[121 * 24:122 * 24]; b[np.abs(b[:, 1] + .093) < .01, 1] = S104
+    return w
+
+
+mesh_world('Baseboards/Baseboards_kitchen', base7)
 lay.Save()
 
 if os.path.exists(SCENE): os.remove(SCENE)
